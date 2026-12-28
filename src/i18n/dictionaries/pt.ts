@@ -59,7 +59,8 @@ const pt = {
     openProfile: "Ver perfil",
   },
   footer: {
-    madeWith: "feito com",
+    madeBy: "Feito por",
+    with: "com",
     and: "e",
     coffee: "café",
   },

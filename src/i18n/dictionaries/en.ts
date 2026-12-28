@@ -61,7 +61,8 @@ const en: Dictionary = {
     openProfile: "View profile",
   },
   footer: {
-    madeWith: "made with",
+    madeBy: "Made by",
+    with: "with",
     and: "and",
     coffee: "coffee",
   },
