@@ -19,4 +19,13 @@ export const projects: Project[] = [
     repo: "https://github.com/nelsomartinss/reformata",
     demo: "https://reformata-one.vercel.app/",
   },
+  {
+    name: "equilibra",
+    description: {
+      pt: "Um app para pessoas com diabetes montarem o prato, somarem os carboidratos e calcularem a dose de insulina da refeição, com busca em tabelas de alimentos brasileiras.",
+      en: "An app that helps people with diabetes build their plate, add up the carbs and calculate the insulin dose for the meal, with search across Brazilian food tables.",
+    },
+    repo: "https://github.com/nelsomartinss/equilibra",
+    demo: "https://equilibra-sable.vercel.app",
+  },
 ];
